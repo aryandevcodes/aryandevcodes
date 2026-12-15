@@ -86,7 +86,7 @@
         fill="none" stroke="var(--grid)"/>
   <path d="M24 48l23-23h77m972 561-22 22h-62" fill="none" stroke="var(--lime)" stroke-width="2.4"/>
   <text class="heading" x="54" y="69" fill="var(--ink)" style="font-size:40px">TECH ARSENAL</text>
-  <text id="github-top-languages" class="micro" x="1065" y="60" text-anchor="end" fill="var(--muted)">JAVA / TYPESCRIPT / PYTHON / JAVASCRIPT</text>
+  <text id="github-top-languages" class="micro" x="1065" y="60" text-anchor="end" fill="var(--muted)">LANGUAGES / JAVA / TYPESCRIPT / HTML / CSS / JAVASCRIPT / PYTHON</text>
 
   <g fill="none" stroke-width="2.1">
     <use href="#wires-a" stroke="var(--cyan)" opacity=".41"/>
