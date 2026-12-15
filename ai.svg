@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="400" viewBox="0 0 1120 400" role="img" aria-labelledby="title desc">
+  <title id="title">AI engineering</title>
+  <desc id="desc">Exploring AI engineering with Spring AI and RAG on a Java backend. A retrieval-augmented generation pipeline: documents, chunking, embeddings, pgvector, retrieval, and an LLM answer, orchestrated with Spring AI.</desc>
+  <style>
+    @font-face { font-family:"HeroDisplay"; font-weight:900; src:url(data:font/woff;base64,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) format("woff"); }
+    :root { --bg1:#070b17; --bg2:#090d1b; --bg3:#130b20; --frame:#080d1a; --panel:#0b1222; --ink:#f2f7ff; --muted:#9db1d0;
+      --grid:#263653; --line:#263a59; --line2:#314565; --cyan:#00e5ff; --pink:#ff43c8; --violet:#c9a5ff; --lime:#c8ff00;
+      --e1:#00e5ff; --e2:#5865f2; --e3:#ff35c8;
+      --fc:#0d1d2b; --lc:#1c7284; --fv:#17132a; --lv:#7250a0; --fp:#211126; --lp:#9a397e; --fk:#16210a; --lk:#7f9a1a;
+      font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace; }
+    @media (prefers-color-scheme:light) { :root {
+        --bg1:#f1f5fb; --bg2:#e9eff8; --bg3:#efe9f7; --frame:#f9fbff; --panel:#ffffff; --ink:#101729; --muted:#33496a;
+        --grid:#a9bbd3; --line:#8ea4c2; --line2:#7d93b3; --cyan:#00657f; --pink:#a31670; --violet:#5e3b9b; --lime:#3d5500;
+        --e1:#008aa8; --e2:#4452d6; --e3:#c21a93;
+        --fc:#dcf1f6; --lc:#4a9bb0; --fv:#ebe5f8; --lv:#8c6bc4; --fp:#f8e3f0; --lp:#c0559a; --fk:#eef3d6; --lk:#7f9a1a;
+    } }
+    .display { font:900 46px "HeroDisplay",system-ui,sans-serif; letter-spacing:1px }
+    .body { font-family:Inter,ui-sans-serif,system-ui,sans-serif }
+    .tag { font-size:13px; letter-spacing:1.8px }
+    .label { font-size:11px; letter-spacing:1px }
+    .tile-t { font-size:12.5px; font-weight:700; letter-spacing:1.2px }
+    .tile-s { font:500 13px system-ui,sans-serif }
+    .muted { fill:var(--muted) } .t-c { fill:var(--cyan) } .t-v { fill:var(--violet) } .t-p { fill:var(--pink) } .t-k { fill:var(--lime) }
+    .signal { stroke-dasharray:5 9; animation:flow 4s linear infinite }
+    .pulse { animation:pulse 3.2s ease-in-out infinite }
+    .runner { animation:edgeTravel 8s linear infinite }
+    .glow-edge { animation:borderGlow 5s ease-in-out infinite }
+    .scan { animation:crt 5.3s ease-in-out infinite }
+    @keyframes flow { to { stroke-dashoffset:-56 } }
+    @keyframes pulse { 0%,100% { opacity:.45 } 50% { opacity:1 } }
+    @keyframes borderGlow { 0%,100% { opacity:.55 } 50% { opacity:1 } }
+    @keyframes edgeTravel { to { stroke-dashoffset:-1000 } }
+    @keyframes crt { 0%,100% { opacity:.07 } 53% { opacity:.14 } }
+    @media (prefers-reduced-motion:reduce) {
+      * { animation:none!important }
+      .motion { display:none }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" style="stop-color:var(--bg1)"/><stop offset=".55" style="stop-color:var(--bg2)"/><stop offset="1" style="stop-color:var(--bg3)"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" style="stop-color:var(--e1)"/><stop offset=".55" style="stop-color:var(--e2)"/><stop offset="1" style="stop-color:var(--e3)"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="var(--grid)" stroke-width=".7" opacity=".6"/>
+      <circle cx="0" cy="0" r="1" fill="var(--line2)" opacity=".5"/>
+    </pattern>
+    <pattern id="scanlines" width="4" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 0H4" stroke="var(--line2)" stroke-width=".5"/>
+    </pattern>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1120" height="400" fill="url(#bg)"/>
+  <rect width="1120" height="400" fill="url(#grid)" opacity=".72"/>
+
+  <path d="M34 42 58 18H1060L1086 44V350L1060 376H58L34 352Z" fill="var(--frame)" fill-opacity=".9" stroke="var(--line)" stroke-width="1.2"/>
+  <path d="M34 42 58 18H1060L1086 44V350L1060 376H58L34 352Z" class="runner" pathLength="1000" fill="none" stroke="url(#edge)" stroke-width="6" stroke-linecap="round" stroke-dasharray="125 875" opacity=".22"/>
+  <path d="M34 42 58 18H1060L1086 44V350L1060 376H58L34 352Z" class="runner" pathLength="1000" fill="none" stroke="url(#edge)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="125 875" opacity=".95"/>
+  <path class="glow-edge" d="M34 82V42L58 18H278" fill="none" stroke="var(--cyan)" stroke-width="2.4" filter="url(#softGlow)"/>
+  <path class="glow-edge" d="M842 18H1060L1086 44V90" fill="none" stroke="var(--pink)" stroke-width="2"/>
+  <path d="M34 325V352L58 376H278" fill="none" stroke="var(--pink)" stroke-width="1.6"/>
+  <path d="M842 376H1060L1086 350V325" fill="none" stroke="var(--cyan)" stroke-width="1.6"/>
+
+  <g transform="translate(68 52)">
+    <circle cx="4" cy="0" r="3" fill="var(--cyan)" class="pulse"/>
+    <circle cx="4" cy="0" r="7" fill="none" stroke="var(--cyan)" stroke-width=".8" opacity=".45"/>
+    <text x="19" y="4.5" class="tag muted">AI ENGINEERING / EXPLORING</text>
+  </g>
+
+  <text class="display" x="68" y="110" fill="var(--ink)">AI STACK</text>
+  <rect x="68" y="122" width="215" height="2.6" rx="1.3" fill="url(#edge)"/>
+  <text class="body" x="68" y="152" font-size="18" font-weight="700" fill="var(--ink)">Spring AI and RAG on a Java backend.</text>
+  <text class="body" x="68" y="174" font-size="14.5" fill="var(--muted)">Ground LLM answers in your own data.</text>
+
+  <g>
+    <path d="M712 82l12-16h316v94l-14 16H712Z" fill="var(--panel)" stroke="var(--line2)"/>
+    <path d="M712 100V82l12-16h60" fill="none" stroke="var(--violet)" stroke-width="1.6"/>
+    <text class="label muted" x="730" y="86">VECTOR SPACE / TOP-K</text>
+      <line x1="886" y1="134" x2="872" y2="158" stroke="var(--cyan)" stroke-width="1.2" stroke-dasharray="3 4" class="signal"/>
+      <line x1="886" y1="134" x2="898" y2="112" stroke="var(--cyan)" stroke-width="1.2" stroke-dasharray="3 4" class="signal"/>
+      <line x1="886" y1="134" x2="906" y2="150" stroke="var(--cyan)" stroke-width="1.2" stroke-dasharray="3 4" class="signal"/>
+      <circle cx="742" cy="112" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="760" cy="148" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="778" cy="126" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="796" cy="104" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="812" cy="156" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="830" cy="118" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="846" cy="142" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="864" cy="106" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="872" cy="158" r="4" fill="var(--cyan)"/>
+      <circle cx="898" cy="112" r="4" fill="var(--cyan)"/>
+      <circle cx="906" cy="150" r="4" fill="var(--cyan)"/>
+      <circle cx="922" cy="126" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="938" cy="104" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="950" cy="156" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="962" cy="132" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="978" cy="110" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="990" cy="148" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="1004" cy="124" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="1018" cy="102" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="1020" cy="152" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="752" cy="132" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="790" cy="138" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="836" cy="98" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="944" cy="128" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="1008" cy="138" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="924" cy="162" r="2.6" fill="var(--line2)" opacity=".8"/>
+      <circle cx="886" cy="134" r="11" fill="none" stroke="var(--lime)" opacity=".5" class="pulse"/>
+      <circle cx="886" cy="134" r="4.6" fill="var(--lime)"/>
+      <circle cx="732" cy="168" r="3.4" fill="var(--lime)"/><text class="label" x="741" y="171.5" fill="var(--lime)">QUERY</text>
+      <circle cx="800" cy="168" r="3.4" fill="var(--cyan)"/><text class="label t-c" x="809" y="171.5">NEAREST</text>
+  </g>
+
+  <path d="M404 205v-8h644v8" fill="none" stroke="var(--violet)" stroke-width="1.4"/>
+  <text class="tag t-v" x="726" y="190" text-anchor="middle" font-size="12">SPRING AI ORCHESTRATES</text>
+
+  <g>
+    <g transform="translate(68 212)">
+      <rect width="140" height="64" rx="6" fill="var(--fc)" stroke="var(--lc)"/>
+      <text class="tile-t t-c" x="12" y="26">DOCUMENTS</text>
+      <text class="tile-s" x="12" y="47" fill="var(--muted)">Your own data</text>
+    </g>
+    <path class="signal" d="M210 244H230" stroke="var(--cyan)" stroke-width="1.8" fill="none"/>
+    <path d="M229 239l6 5-6 5Z" fill="var(--cyan)"/>
+    <g transform="translate(236 212)">
+      <rect width="140" height="64" rx="6" fill="var(--fc)" stroke="var(--lc)"/>
+      <text class="tile-t t-c" x="12" y="26">CHUNKING</text>
+      <text class="tile-s" x="12" y="47" fill="var(--muted)">Split into passages</text>
+    </g>
+    <path class="signal" d="M378 244H398" stroke="var(--cyan)" stroke-width="1.8" fill="none"/>
+    <path d="M397 239l6 5-6 5Z" fill="var(--cyan)"/>
+    <g transform="translate(404 212)">
+      <rect width="140" height="64" rx="6" fill="var(--fv)" stroke="var(--lv)"/>
+      <text class="tile-t t-v" x="12" y="26">EMBEDDINGS</text>
+      <text class="tile-s" x="12" y="47" fill="var(--muted)">Text to vectors</text>
+    </g>
+    <path class="signal" d="M546 244H566" stroke="var(--cyan)" stroke-width="1.8" fill="none"/>
+    <path d="M565 239l6 5-6 5Z" fill="var(--cyan)"/>
+    <g transform="translate(572 212)">
+      <rect width="140" height="64" rx="6" fill="var(--fv)" stroke="var(--lv)"/>
+      <text class="tile-t t-v" x="12" y="26">PGVECTOR</text>
+      <text class="tile-s" x="12" y="47" fill="var(--muted)">Vector store</text>
+    </g>
+    <path class="signal" d="M714 244H734" stroke="var(--cyan)" stroke-width="1.8" fill="none"/>
+    <path d="M733 239l6 5-6 5Z" fill="var(--cyan)"/>
+    <g transform="translate(740 212)">
+      <rect width="140" height="64" rx="6" fill="var(--fp)" stroke="var(--lp)"/>
+      <text class="tile-t t-p" x="12" y="26">RETRIEVAL</text>
+      <text class="tile-s" x="12" y="47" fill="var(--muted)">Top-k context</text>
+    </g>
+    <path class="signal" d="M882 244H902" stroke="var(--cyan)" stroke-width="1.8" fill="none"/>
+    <path d="M901 239l6 5-6 5Z" fill="var(--cyan)"/>
+    <g transform="translate(908 212)">
+      <rect width="140" height="64" rx="6" fill="var(--fk)" stroke="var(--lime)"/>
+      <text class="tile-t t-k" x="12" y="26">LLM ANSWER</text>
+      <text class="tile-s" x="12" y="47" fill="var(--muted)">Grounded response</text>
+    </g>
+  </g>
+
+  <g>
+    <g transform="translate(68 298)" color="var(--cyan)">
+      <rect width="236" height="50" rx="5" fill="var(--panel)" stroke="currentColor" stroke-opacity=".45"/>
+      <rect width="3" height="50" rx="1.5" fill="currentColor"/>
+      <text class="tile-t" x="15" y="21" fill="currentColor">SPRING AI</text>
+      <text class="tile-s" x="15" y="40" fill="var(--muted)">Java-native LLM integration</text>
+    </g>
+    <g transform="translate(317.33 298)" color="var(--violet)">
+      <rect width="236" height="50" rx="5" fill="var(--panel)" stroke="currentColor" stroke-opacity=".45"/>
+      <rect width="3" height="50" rx="1.5" fill="currentColor"/>
+      <text class="tile-t" x="15" y="21" fill="currentColor">RAG</text>
+      <text class="tile-s" x="15" y="40" fill="var(--muted)">Answers grounded in data</text>
+    </g>
+    <g transform="translate(566.66 298)" color="var(--pink)">
+      <rect width="236" height="50" rx="5" fill="var(--panel)" stroke="currentColor" stroke-opacity=".45"/>
+      <rect width="3" height="50" rx="1.5" fill="currentColor"/>
+      <text class="tile-t" x="15" y="21" fill="currentColor">EMBEDDINGS</text>
+      <text class="tile-s" x="15" y="40" fill="var(--muted)">Semantic search over vectors</text>
+    </g>
+    <g transform="translate(815.99 298)" color="var(--lime)">
+      <rect width="236" height="50" rx="5" fill="var(--panel)" stroke="currentColor" stroke-opacity=".45"/>
+      <rect width="3" height="50" rx="1.5" fill="currentColor"/>
+      <text class="tile-t" x="15" y="21" fill="currentColor">PGVECTOR</text>
+      <text class="tile-s" x="15" y="40" fill="var(--muted)">Vector search inside PostgreSQL</text>
+    </g>
+  </g>
+
+  <rect class="scan" width="1120" height="400" fill="url(#scanlines)" pointer-events="none"/>
+</svg>

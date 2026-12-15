@@ -1,267 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="615" viewBox="0 0 900 615" role="img" aria-labelledby="title description">
-  <title id="title">Mission board</title>
-  <desc id="description">Mission board. Double Ledger uses idempotent UPI payments with paired debit and credit entries and ordered account locking. Syncora provides real-time chat, video calls, and a shared whiteboard. CiviGuard supports citizen incident reporting and role-based case management.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="92" viewBox="0 0 1120 92" role="img" aria-labelledby="title desc">
+  <title id="title">Featured projects</title>
+  <desc id="desc">Featured projects: Double Ledger, Syncora, CiviGuard and WorkZen.</desc>
   <style>
+    @font-face { font-family:"HeroDisplay"; font-weight:900; src:url(data:font/woff;base64,d09GRgABAAAAAAwcAA8AAAAAEcwAAQABAAAAAAAAAAAAAAAAAAAAAAAAAABHREVGAAAKnAAAACMAAABGACoACkdQT1MAAArAAAABAQAAAWAwSCwIR1NVQgAAC8QAAAAqAAAAKrj6uPRPUy8yAAAI4AAAAEgAAABgYXtcgVNUQVQAAAvwAAAAKQAAACp5lWwRY21hcAAACSgAAABUAAAAaAHmAdNnYXNwAAAKlAAAAAgAAAAIAAAAEGdseWYAAAFYAAAGGgAACkKbDl8kaGVhZAAAB/AAAAA2AAAANgqBpMtoaGVhAAAIwAAAACAAAAAkCD0CgmhtdHgAAAgoAAAAlgAAALR/IAfBbG9jYQAAB5QAAABcAAAAXDlSO8ttYXhwAAAHdAAAAB0AAAAgADkAmG5hbWUAAAl8AAABAgAAAhAw00s7cG9zdAAACoAAAAATAAAAIP+fADJ4nHWWW2wUZRTHz/kGdku5tNPtdKVCy3Sg8w1CbRlm6YUAzq7igyaKUfHBtDzRCAkkatQohAcuYuQWIenQKW1Rw8WIaL0APoiCgKXQIRJigiaKpPJQCIkYgTCn5puZLtMSs9vddvd85/zOOf9zvgKDRgCpkHlQBCkAU56byZjqnLIyRdYsVZFVS23kOY77jKzRQa3YRq1svpHlPGv4J69dw/WHASRoApDGMw9KoAzKhZfAg1KaSIZvCW2GagWPJjaNZw1pTFGpkTWoRfjDd2g983jW2DQxXZiaM3kXz3F3vfsmINQDSAnmgQJgVlVXWyGdolYlFLm0zFSVvhCFNfo3imW5mJXwrIH7jSx3i2U6WCy7APczHA9FeTY5hJLVRtZkZA0B04wOLQ9AaKlAwDZAcZb9HJwVJ5XhRyNzaIywx3vMc9e6a92Y7biYrZy3DOxoIMqqgHkwdURWQcU0S5VVS7wKvj6e4yOK72KDkTXER/vDxHPzqXWlSzd5jgMgNABIDw3TmrIqm7Imq3JDOx5ob6cXmUcDWO7XYnnAUQkAR5gHUmhd6TDPrwWEMQDsYqCIkM8yFeFJELXxHG/Htg4RPcdffp7N9U/ej81uMg8mhd7MlKkgKpqkyQ3ulsG9NIS4d3BLiJCh83Q+E2BE1OPYBRgbUSsN7cxiF/yzLkTVasnnlEqJlCRJru+69Xe3e/sO8+g31Pxa/JN+QZ0qYvUN+mCiKALK9V34QUcXrWAeTcPf/Vq8QhXAIBMpLAXpB7qR10hv1If9XCiFU7OQbawLeb2wKHY/TAQ5PgcJbWwwS/V5tQXSZ/08x48JT4O4+ROIeJYyD+RRmg94TGU0zRL/rdEsLe5IEjGToOqaosVotLSCqqWy5afPtQ8jFbh+n3A2OJjHOmIJLMxXSY8pwlKD30ZoV7kfoTdUCi2L0QoNd4c15DmebVrLs8bWEDv6I9JSKQC7yjxIAoh5EHOENTQgxMPmuq7fF2MaVmmk91jsSKVsvt8X06kGIA0wDxIAKpooniep+UuswZoeamae/w8b79dGlmNWMw8mBJaplHiiJklo0N2POzq27en4iO6+cfAA8+g5/FT8+LXYT3XibA0Ao4jOQrTM9LxwHvRkDSINdZ851U2ErPvMKQtNNK3r1y06R+czg4OAQ/8CSDXMgwKRfxAaZcxRz9Erf3xLX+BEPEFXcQrNp1silgkgSZHeLdFWBVXFFAJnHlXglU7c5XbSCldsajGl9wK9l8Hk/1X8WFTPcptzm2Nn+E7HcCGtwoX0/ezFOnbxnGHkOLXoi2d/iBPexQmCAwFwY1hZU05qKVO+rp4d6MS/DCwJKzocfWr+prFURYtpSMQXe7NBhG6jVU4coZXNxDS39W2NNrd13ebii9cdQLAA2G3mQfUIfVoPes/fR6e5zR3cQU+hQ+8FUTZwW5ekohJdBNPrazc46+oXhXG2j59cWPJo+S7d5mJGEwDsEPOgECYCiChoyqaiKWha+BU9i99tbmmhz7/u2Yw7ac3uHnx6Zzz3ySMYw3sin/vZEMu/xE74l7AtTDzA2YSHnTW6zdsEBMt7S8PDo+7GmDdx6Q738SRlh/1RK+6gVdzW8RC39bxXZxOguAvYS+yC0FIweYEq8Dhl8Udu66ze0W3uH48rqRK0+3thbmZefCmkldLkqH8ABE9hMlkYNHb6gpkJWc4jRVhtslZcrJVs4bZemanap1VVVId82zcCE2pnd5gH5VARRtUfWEWBjMUgnJm+YFaSzabWqAhdYT+pFbfTauPxR9Zxm++MPlui2xx71oebBfrBEfegWWeZSsZxHNHBzNDb0A9bxVZK18mmSCvj8Cc2YGrt9AWzou0N/SwHkrBJWaYiRcfx4O7d9IIjtCrUUxhNSZ2FpoIJPDePzHZm7fZ7RZwmuIy/4msi/rw6S1WasPtySNCEt+Ei+0F8kxJkTQ7e7u0Vka2hG9IrrB80MOK9iLdC7OexlqmkFT3oxwy9Sjml27xMSQotLNMWzEw49BmudF59X1mkUSs+ST8VMf0x42hZ7SR5+grDrq7MVC21Vn7T3J3b88yUKqejoOA/A653XwAAeJxjYGRgYNBlCGZgZXBmYGEA8RCAiYERABNvANIAAAAAAAAAACIATgBxAI8ApQC5AOYA/QEJASQBQQFQAWkBfwGnAccB7AISAkoCXAJ4Ao0CqwLKAuEC9wMlAzYDYgOZA7QD2wQHBBwEWASJBJUEpgS4BMkE1gTjBOMFIQABAAAAAgBCWlisoF8PPPUAAwPoAAAAAMoDDTEAAAAA3R9Tk/9E/wYFAwPcAAAABgACAAAAAAAAeJwlib0JwkAARl/uiwHRMmAlFgErsYk57i4hhOAGruIOLmBnY+06goUbiKVCCkHF2L2f6EmqNUENpSxOLcG8CeZMUI3TBs+FmcbEmuI1wuuIU4NThdUEpy1W/u+mI+37nSw+kGnBUvNPp4JcLT7aEanGK1CYK0nPK7zZo99XRc4NywNLhzVDEjOg5EUZtaATxRcshh1MAAB4nGNgZGBg/vyfl4GBNf6/y98XrMwMjAyoQBcAjt0FxnicY2BhamduYWBlYGDqYopgYGDwhtCMcQxGjDEMqIARmePn7+fKcIBBgSGK+fN/XgYG5s8Mn2FqmFyYLjAwMCgwMAEAA2kLsHicNctBCoJAGIDRl0YEyaw6wGxSkwHdNrvu0MrTep/oDL8g9G3e6kODFnet0+HZB8lV4yIbzF6qNQJZr1hU7wg3iG/8YjvuTvKvmPSeHsYdObsNsXicfdHNLkNBHIbx3/hKiFhYisXEioSWroQVwrJEhHXVaEs5ctoSd+ACXKu1dJzQhNg9M/m/z7wzg3mlaWFmHh9UHKz6qHjKUliueFojxIpnJmZmrYTziueshv4XBxbDW8VzFsK7I4Unr0o9HV1DUcO2HbuiC11JdKp0rWeoVHgUnWW6k7Rz5sDIUFehNBCtZ9fQk4E9dXWdnO8auVbTVnhQzztJX9LSMZIUbtWzZ/LEDZuil8oRnUsGktKz5EZ0kufGXZpaHiR7orVf3dfU/rjPob6WtvtsHjcZr0sNNdv5PfY1nWo6tv8rvzWRv8ytBnqV+cfwX+pK+v6B791PFtxQOwAAeJxjYGYAg/9zGIwYsAAAKoMB0QAAAQAB//8AD3icY2BkYGDgYYAARgZGBikGRjALghmQaIg8AxZ5RgAKegA1AHicHZCxS8NgEMV/9yXWmNqkpCFpijjp6uDSXcTJUVxcdHBR6SCOzu5uzv4Fzu6Cm4OgiJSqRUSrdBLcnuQbHry7e/cedxgQs8Qqbn1jc4vkaO9kQEIIIFHP7XD/eEBUM48QR4R5rHhlxja7HHDKGRdccsU1tzzwwhd/1rC2FbaAkWE4QmZoMMscTeZJaZPRoaCkS0UPR6knKk1wFLqh0iMhLX1T6JlSb/T0jqOlH1JNCYm1RgbkxCyDdxhSaUpAzCJNYnJyHKZPIk0IKNSn1DmVdnw19Dtdvdaq+isa+/wRpUYEJBp7VgEBpl9SoOPTTHekuq+v0wfmu1Yr/wHwE0tyAAAAAAEAAAAKACYAKAACREZMVAAObGF0bgAYAAQAAAAA//8AAAAAAAAAAAAAAAB4nGNgZGBk4GBgZGBgEAGTMgxM5ekZJSAmAxNYhIGRjbmFgQEALJQCiwAAAA==) format("woff"); }
     :root {
-      --bg: #0b1425;
-      --panel: #121e32;
-      --raised: #192945;
-      --ink: #f2f7fe;
-      --muted: #b8cadf;
-      --quiet: #a2b8cf;
-      --line: #334967;
-      --grid: #344b67;
-      --hero-a: #1d3554;
-      --hero-b: #0a1221;
-      --skyline: #192d47;
-      --sky-edge: #345977;
-      --cyan: #79e8f5;
-      --pink: #ffa4d8;
-      --lime: #daef9a;
-      --violet: #c5b7ff;
-      --cyan-panel: #123247;
-      --pink-panel: #372640;
-      --lime-panel: #2a382f;
-      --level0: #263952;
-      --level1: #315978;
-      --level2: #3b859c;
-      --level3: #6bd1da;
-      --level4: #c9ee9a;
-      --highlight: #a6e6ef;
-      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      --bg:#03040a; --panel:#090d19; --deep:#10162a; --ink:#f4f8ff; --muted:#9eb4d1;
+      --grid:#29405f; --cyan:#00f2ff; --pink:#ff2bd6;
+      --lime:#c8ff00;
+      font-family:ui-monospace,Consolas,"Liberation Mono",monospace;
     }
-    @media (prefers-color-scheme: light) {
+    @media (prefers-color-scheme:light) {
       :root {
-      --bg: #eef3fa;
-      --panel: #fcfdff;
-      --raised: #e0e9f5;
-      --ink: #14253c;
-      --muted: #3b4f67;
-      --quiet: #465e77;
-      --line: #a9bad1;
-      --grid: #a1b8d0;
-      --hero-a: #f3f7ff;
-      --hero-b: #cbdcee;
-      --skyline: #c2d2e6;
-      --sky-edge: #8aa7c5;
-      --cyan: #005a70;
-      --pink: #8f215d;
-      --lime: #345313;
-      --violet: #593991;
-      --cyan-panel: #d5edf3;
-      --pink-panel: #f5dfee;
-      --lime-panel: #e3edce;
-      --level0: #d0dceb;
-      --level1: #9ebbd0;
-      --level2: #5d9eb2;
-      --level3: #217d8c;
-      --level4: #3f611c;
-      --highlight: #ffffff;
+        --bg:#e8edf5; --panel:#f8fbff; --deep:#dce6f2; --ink:#101729; --muted:#2e4564;
+        --grid:#536c8b; --cyan:#00657f; --pink:#a31670;
+        --lime:#3d5500;
       }
     }
-    .ink { fill: var(--ink); }
-    .muted { fill: var(--muted); }
-    .quiet { fill: var(--quiet); }
-    .cyan { fill: var(--cyan); }
-    .pink { fill: var(--pink); }
-    .lime { fill: var(--lime); }
-    .violet { fill: var(--violet); }
-    .display { letter-spacing: -.045em; }
-    .mono { font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
-    .eyebrow { font-family: ui-monospace, Consolas, "Liberation Mono", monospace; letter-spacing: .075em; }
-    a:hover .link-border, a:focus-visible .link-border { stroke: var(--cyan); stroke-width: 2; }
-    @media (prefers-reduced-motion: reduce) { .motion { display: none; } }
-:root { --bg: #080a17; --panel: #10142a; --raised: #191e39; --ink: #f5f8ff; --muted: #c2cee8; --quiet: #a8b6d4; --line: #3e4d73; --grid: #273457; --cyan: #55f4ff; --pink: #ff80cd; --lime: #d6fa72; --violet: #c1adff; --cyan-panel: #11263a; --pink-panel: #331c42; --lime-panel: #273225; --level0: #262d49; --level1: #345479; --level2: #39849f; --level3: #69dce6; --level4: #d6fa72; --shine: #e0ffff; --city-far: #161d3b; --city-near: #10172e; }
-@media (prefers-color-scheme: light) { :root { --bg: #eef1fa; --panel: #f8faff; --raised: #dce5f5; --ink: #15243d; --muted: #3b4c69; --quiet: #495b78; --line: #a2b2ce; --grid: #b6c5dc; --cyan: #005f77; --pink: #932569; --lime: #395710; --violet: #553998; --cyan-panel: #d5eef5; --pink-panel: #f1ddeb; --lime-panel: #e3efcd; --level0: #d5deef; --level1: #9ebdd3; --level2: #5898b4; --level3: #217a91; --level4: #395710; --shine: #ffffff; --city-far: #c0cee9; --city-near: #adbedb; } }
+    .heading { font:900 40px "HeroDisplay",system-ui,sans-serif; letter-spacing:1px }
+    .micro { font-size:14px; letter-spacing:1.4px }
+    .scan { animation:crt 5.3s ease-in-out infinite }
+    .pulse { stroke-dasharray:22 124; animation:trace 5s linear infinite }
+    .back { animation-direction:reverse; animation-delay:-2.35s }
+    .still { display:none }
+    @keyframes crt { 0%,100% { opacity:.085 } 53% { opacity:.19 } }
+    @keyframes trace { to { stroke-dashoffset:-146 } }
+    @media (prefers-reduced-motion:reduce) {
+      * { animation:none!important }
+      .motion { display:none }
+      .still { display:inline }
+    }
+    .shard {
+      transform-box:fill-box; transform-origin:center;
+      animation:boot 9s ease-in-out infinite; animation-delay:var(--phase,0s);
+    }
+    .rim {
+      stroke-dasharray:12 88;
+      animation:rim 5.8s linear infinite; animation-delay:var(--phase,0s);
+    }
+    .project-large { font:880 46px system-ui,sans-serif; letter-spacing:-.9px }
+    .project { font:850 39px system-ui,sans-serif; letter-spacing:-.6px }
+    .copy { font:540 24px system-ui,sans-serif; letter-spacing:-.18px }
+    .link { cursor:pointer }
+    .link:focus-visible .case,.link:hover .case { stroke-width:3; stroke:currentColor }
+    @keyframes boot {
+      0%,100% { transform:translateY(0) scale(1); opacity:1 }
+      39%,70% { transform:translateY(-4px) scale(1); opacity:1 }
+      43% { transform:translateY(-3px) scale(.987); opacity:.71 }
+      46% { transform:translateY(-4px) scale(1); opacity:1 }
+      48% { transform:translateY(-4px) scale(.993); opacity:.82 }
+      50% { transform:translateY(-4px) scale(1); opacity:1 }
+    }
+    @keyframes rim { to { stroke-dashoffset:-100 } }
+      .tile-t { font-size:12.5px; font-weight:700; letter-spacing:1.2px }
+    .tile-s { font:500 13.5px system-ui,sans-serif }
   </style>
   <defs>
-<clipPath id="frame"><rect x="1.3" y="1.3" width="897.4" height="612.4" rx="21" fill="white"/></clipPath>
-
-    <linearGradient id="field" x1="0%" x2="100%" y1="0%" y2="100%">
-      <stop stop-color="var(--cyan-panel)"/>
-      <stop offset=".45" stop-color="var(--bg)"/>
-      <stop offset="1" stop-color="var(--pink-panel)"/>
-    </linearGradient>
-    <linearGradient id="scan-gradient" x1="0%" x2="0%" y1="0%" y2="100%">
-      <stop stop-color="var(--cyan)" stop-opacity="0"/>
-      <stop offset=".83" stop-color="var(--cyan)" stop-opacity=".16"/>
-      <stop offset="1" stop-color="var(--cyan)" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="trace">
-      <stop stop-color="var(--cyan)" stop-opacity="0"/>
-      <stop offset=".53" stop-color="var(--cyan)"/>
-      <stop offset="1" stop-color="var(--pink)"/>
-    </linearGradient>
-    <radialGradient id="halo">
-      <stop stop-color="var(--cyan)" stop-opacity=".24"/>
-      <stop offset="1" stop-color="var(--cyan)" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="matrix" width="25" height="25" patternUnits="userSpaceOnUse">
-      <path d="M0 25V0H25" fill="none" stroke="var(--grid)" stroke-opacity=".54"/>
-      <circle cx="1" cy="1" r="1.1" fill="var(--line)" opacity=".55"/>
+    <pattern id="scanlines" width="8" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 .5h8" stroke="var(--grid)"/>
     </pattern>
-    <filter id="neon" x="-90%" y="-90%" width="280%" height="280%">
-      <feGaussianBlur in="SourceGraphic" stdDeviation="2.2" result="halo"/>
-      <feMerge><feMergeNode in="halo"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <linearGradient id="alloy" x2="1" y2="1">
+      <stop stop-color="#8a2be2" stop-opacity=".25"/>
+      <stop offset=".32" stop-color="#00f0ff" stop-opacity=".08"/>
+      <stop offset=".7" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ff2bd6" stop-opacity=".21"/>
+    </linearGradient>
+    <filter id="neon" x="-.3" y="-.4" width="1.6" height="1.8" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.7"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <filter id="spectral" x="-15%" y="-45%" width="130%" height="190%" color-interpolation-filters="sRGB">
-      <feTurbulence type="fractalNoise" baseFrequency=".03 .55" numOctaves="1" seed="8" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G"/>
-      <feColorMatrix type="saturate" values="1.5"/>
-      <feOffset dx="2.6" dy="0" result="shift"/>
-      <feBlend in="SourceGraphic" in2="shift" mode="screen"/>
-      <feDropShadow dx="-2" dy="0" stdDeviation="1" flood-color="#ff4fda" flood-opacity=".40"/>
-    </filter>
-
   </defs>
-<rect x="0.65" y="0.65" width="898.7" height="613.7" rx="22" fill="var(--bg)" stroke="var(--line)" stroke-width="1.3"/>
-<g clip-path="url(#frame)">
-<rect x="1" y="1" width="898" height="613" rx="0" fill="url(#field)"/>
-<rect x="1" y="1" width="898" height="613" rx="0" fill="url(#matrix)" opacity=".56"/>
-<path d="M4 4H875l21 21V611H25l-21 -21Z" fill="none" stroke="var(--line)" stroke-width="1.6" opacity=".80"/>
-<path d="M4 56V18l14-14h81" fill="none" stroke="var(--cyan)" stroke-width="2" opacity=".8"/>
-<path d="M896 578V611h-89" fill="none" stroke="var(--cyan)" stroke-width="2" opacity=".8"/>
-<path d="M25 611H108" fill="none" stroke="var(--line)" stroke-width="2" opacity=".8"/>
-<g class="motion">
-<path d="M4 56V18L18 4H875l21 21" fill="none" stroke="url(#trace)" stroke-width="1.7" stroke-dasharray="28 540"/>
-<animate attributeName="stroke-dashoffset" values="0;-568" keyTimes="0;1" dur="6.5s" begin="0s" repeatCount="indefinite"/>
-</g>
-<text x="34" y="59" class="ink display" font-size="43" font-weight="807">Mission board</text>
-<path d="M34 74h68l9 7H813l8-7h45" fill="none" stroke="var(--line)" stroke-width="1.3"/>
-<path d="M34 74h57" fill="none" stroke="var(--cyan)" stroke-width="2.4"/>
-<a href="https://github.com/aryandevcodes/double-ledger-banking-system" aria-label="Double Ledger on GitHub">
-<path d="M34 87H854l12 12V332H46l-12 -12Z" fill="var(--panel)" stroke="var(--cyan)" stroke-opacity=".38" stroke-width="1.2" class="link-border"/>
-<g class="motion">
-<rect x="46" y="63" width="808" height="29" rx="0" fill="url(#scan-gradient)"/>
-<animateTransform attributeName="transform" type="translate" from="0 0" to="0 245" dur="7.2s" begin="0s" repeatCount="indefinite"/>
-<animate attributeName="opacity" values="0;.66;.66;0" keyTimes="0;.16;.84;1" dur="7.2s" begin="0s" repeatCount="indefinite"/>
-</g>
-<text x="53" y="138" class="ink display" font-size="42" font-weight="805">Double Ledger</text>
-<text x="53" y="172" font-size="19" class="muted"><tspan x="53" dy="0">Idempotent UPI payments with paired</tspan><tspan x="53" dy="24">debit and credit entries and ordered</tspan><tspan x="53" dy="24">account locking.</tspan></text>
-<path d="M561.0 111H707.0l12 12V148H573.0l-12 -12Z" fill="var(--raised)" stroke="var(--cyan)" stroke-opacity=".38" stroke-width="1.2"/>
-<text x="640.0" y="135.5" class="cyan" font-size="16" font-weight="735" text-anchor="middle">UPI transfer</text>
-<g class="motion">
-<path d="M569.0 112H702.0" fill="none" stroke="var(--cyan)" stroke-width="2.5"/>
-<animate attributeName="opacity" values=".12;.93;.12" keyTimes="0;.53;1" dur="5.4s" begin="0s" repeatCount="indefinite"/>
-</g>
-<path d="M640.0 150V179" fill="none" stroke="var(--cyan)" stroke-width="1.6" opacity=".65"/>
-<circle class="motion" r="3.6" fill="var(--cyan)" opacity="0"><animateMotion path="M640.0 150V179" dur="5.4s" begin="0s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.06;0.28;1" calcMode="linear"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.06;0.085;0.255;0.28;1" dur="5.4s" begin="0s" repeatCount="indefinite"/></circle>
-<circle cx="640.0" cy="179" r="6.1049999999999995" fill="none" stroke="var(--cyan)" opacity=".38"/>
-<circle cx="640.0" cy="179" r="2.4050000000000002" fill="var(--cyan)" opacity=".75"/>
-<g class="motion">
-<circle cx="640.0" cy="179" r="3.7" fill="var(--cyan)" filter="url(#neon)"/>
-<animate attributeName="opacity" values=".12;.95;.12" keyTimes="0;.52;1" dur="5.4s" begin="-0.95s" repeatCount="indefinite"/>
-</g>
-<path d="M640.0 179H530l-13 13V203" fill="none" stroke="var(--pink)" stroke-width="1.8" opacity=".68" stroke-linejoin="round"/>
-<circle class="motion" r="4" fill="var(--pink)" opacity="0"><animateMotion path="M640.0 179H530l-13 13V203" dur="5.4s" begin="0s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.28;0.62;1" calcMode="linear"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.305;0.595;0.62;1" dur="5.4s" begin="0s" repeatCount="indefinite"/></circle>
-<path d="M640.0 179H750l13 13V203" fill="none" stroke="var(--lime)" stroke-width="1.8" opacity=".68" stroke-linejoin="round"/>
-<circle class="motion" r="4" fill="var(--lime)" opacity="0"><animateMotion path="M640.0 179H750l13 13V203" dur="5.4s" begin="0s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.28;0.62;1" calcMode="linear"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.305;0.595;0.62;1" dur="5.4s" begin="0s" repeatCount="indefinite"/></circle>
-<path d="M448 203H574l12 12V240H460l-12 -12Z" fill="var(--raised)" stroke="var(--pink)" stroke-opacity=".38" stroke-width="1.2"/>
-<text x="517.0" y="227.5" class="pink" font-size="16" font-weight="735" text-anchor="middle">Debit entry</text>
-<g class="motion">
-<path d="M456 204H569" fill="none" stroke="var(--pink)" stroke-width="2.5"/>
-<animate attributeName="opacity" values=".12;.93;.12" keyTimes="0;.53;1" dur="5.4s" begin="-1.55s" repeatCount="indefinite"/>
-</g>
-<path d="M694 203H820l12 12V240H706l-12 -12Z" fill="var(--raised)" stroke="var(--lime)" stroke-opacity=".38" stroke-width="1.2"/>
-<text x="763.0" y="227.5" class="lime" font-size="16" font-weight="735" text-anchor="middle">Credit entry</text>
-<g class="motion">
-<path d="M702 204H815" fill="none" stroke="var(--lime)" stroke-width="2.5"/>
-<animate attributeName="opacity" values=".12;.93;.12" keyTimes="0;.53;1" dur="5.4s" begin="-1.55s" repeatCount="indefinite"/>
-</g>
-<path d="M517 245v9H763v-9M640.0 254v6" fill="none" stroke="var(--line)" stroke-width="1.35" stroke-linejoin="round"/>
-<text x="640.0" y="284" class="muted" font-size="16" font-weight="600" text-anchor="middle">One database transaction</text>
-<path d="M424 110V306" fill="none" stroke="var(--line)"/>
-</a>
-<a href="https://github.com/aryandevcodes/syncora" aria-label="Syncora on GitHub">
-<path d="M34 345H431l12 12V594H46l-12 -12Z" fill="var(--panel)" stroke="var(--violet)" stroke-opacity=".38" stroke-width="1.2" class="link-border"/>
-<g class="motion">
-<rect x="44" y="321" width="389" height="29" rx="0" fill="url(#scan-gradient)"/>
-<animateTransform attributeName="transform" type="translate" from="0 0" to="0 246" dur="7.6s" begin="-1.6s" repeatCount="indefinite"/>
-<animate attributeName="opacity" values="0;.66;.66;0" keyTimes="0;.16;.84;1" dur="7.6s" begin="-1.6s" repeatCount="indefinite"/>
-</g>
-<text x="52" y="388" class="ink display" font-size="33" font-weight="790">Syncora</text>
-<text x="52" y="416" font-size="17.7" class="muted"><tspan x="52" dy="0">Real-time chat, video calls, and a shared</tspan><tspan x="52" dy="22">whiteboard.</tspan></text>
-<path d="M52 502H159l12 12V539H64l-12 -12Z" fill="var(--raised)" stroke="var(--violet)" stroke-opacity=".38" stroke-width="1.2"/>
-<text x="111.5" y="526.5" class="violet" font-size="16" font-weight="735" text-anchor="middle">Workspace</text>
-<g class="motion">
-<path d="M60 503H154" fill="none" stroke="var(--violet)" stroke-width="2.5"/>
-<animate attributeName="opacity" values=".12;.93;.12" keyTimes="0;.53;1" dur="4.4s" begin="0s" repeatCount="indefinite"/>
-</g>
-<path d="M171 520H242.23" fill="none" stroke="var(--violet)" opacity=".63"/>
-<circle cx="242.23" cy="520" r="5.444999999999999" fill="none" stroke="var(--violet)" opacity=".38"/>
-<circle cx="242.23" cy="520" r="2.145" fill="var(--violet)" opacity=".75"/>
-<g class="motion">
-<circle cx="242.23" cy="520" r="3.3" fill="var(--violet)" filter="url(#neon)"/>
-<animate attributeName="opacity" values=".12;.95;.12" keyTimes="0;.52;1" dur="3.3s" begin="-0.3s" repeatCount="indefinite"/>
-</g>
-<path d="M171 520H235.23l7 -41H304" fill="none" stroke="var(--cyan)" stroke-width="1.4" opacity=".43" stroke-linejoin="round"/>
-<g class="motion">
-<path d="M171 520H235.23l7 -41H304" fill="none" stroke="var(--cyan)" stroke-width="2.5" stroke-dasharray="17 145" stroke-linejoin="round" opacity=".69"/>
-<animate attributeName="stroke-dashoffset" values="0;-162" keyTimes="0;1" dur="4.4s" begin="0.0s" repeatCount="indefinite"/>
-</g>
-<circle class="motion" r="3.7" fill="var(--cyan)" opacity="0"><animateMotion path="M171 520H235.23l7 -41H304" dur="4.4s" begin="0.0s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.1;0.68;1" calcMode="linear"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1;0.125;0.655;0.68;1" dur="4.4s" begin="0.0s" repeatCount="indefinite"/></circle>
-<path d="M304 462H413l12 12V496H316l-12 -12Z" fill="var(--raised)" stroke="var(--cyan)" stroke-opacity=".38" stroke-width="1.2"/>
-<text x="364.5" y="485.0" class="cyan" font-size="16" font-weight="735" text-anchor="middle">Chat</text>
-<g class="motion">
-<path d="M312 463H408" fill="none" stroke="var(--cyan)" stroke-width="2.5"/>
-<animate attributeName="opacity" values=".12;.93;.12" keyTimes="0;.53;1" dur="4.4s" begin="-0.7s" repeatCount="indefinite"/>
-</g>
-<path d="M171 520H235.23l7 1H304" fill="none" stroke="var(--pink)" stroke-width="1.4" opacity=".43" stroke-linejoin="round"/>
-<g class="motion">
-<path d="M171 520H235.23l7 1H304" fill="none" stroke="var(--pink)" stroke-width="2.5" stroke-dasharray="17 145" stroke-linejoin="round" opacity=".69"/>
-<animate attributeName="stroke-dashoffset" values="0;-162" keyTimes="0;1" dur="4.4s" begin="-0.71s" repeatCount="indefinite"/>
-</g>
-<circle class="motion" r="3.7" fill="var(--pink)" opacity="0"><animateMotion path="M171 520H235.23l7 1H304" dur="4.4s" begin="-0.71s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.1;0.68;1" calcMode="linear"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1;0.125;0.655;0.68;1" dur="4.4s" begin="-0.71s" repeatCount="indefinite"/></circle>
-<path d="M304 504H413l12 12V538H316l-12 -12Z" fill="var(--raised)" stroke="var(--pink)" stroke-opacity=".38" stroke-width="1.2"/>
-<text x="364.5" y="527.0" class="pink" font-size="16" font-weight="735" text-anchor="middle">Calls</text>
-<g class="motion">
-<path d="M312 505H408" fill="none" stroke="var(--pink)" stroke-width="2.5"/>
-<animate attributeName="opacity" values=".12;.93;.12" keyTimes="0;.53;1" dur="4.4s" begin="-1.41s" repeatCount="indefinite"/>
-</g>
-<path d="M171 520H235.23l7 43H304" fill="none" stroke="var(--lime)" stroke-width="1.4" opacity=".43" stroke-linejoin="round"/>
-<g class="motion">
-<path d="M171 520H235.23l7 43H304" fill="none" stroke="var(--lime)" stroke-width="2.5" stroke-dasharray="17 145" stroke-linejoin="round" opacity=".69"/>
-<animate attributeName="stroke-dashoffset" values="0;-162" keyTimes="0;1" dur="4.4s" begin="-1.42s" repeatCount="indefinite"/>
-</g>
-<circle class="motion" r="3.7" fill="var(--lime)" opacity="0"><animateMotion path="M171 520H235.23l7 43H304" dur="4.4s" begin="-1.42s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.1;0.68;1" calcMode="linear"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1;0.125;0.655;0.68;1" dur="4.4s" begin="-1.42s" repeatCount="indefinite"/></circle>
-<path d="M304 546H413l12 12V580H316l-12 -12Z" fill="var(--raised)" stroke="var(--lime)" stroke-opacity=".38" stroke-width="1.2"/>
-<text x="364.5" y="569.0" class="lime" font-size="16" font-weight="735" text-anchor="middle">Whiteboard</text>
-<g class="motion">
-<path d="M312 547H408" fill="none" stroke="var(--lime)" stroke-width="2.5"/>
-<animate attributeName="opacity" values=".12;.93;.12" keyTimes="0;.53;1" dur="4.4s" begin="-2.12s" repeatCount="indefinite"/>
-</g>
-</a>
-<a href="https://github.com/aryandevcodes/civiguard" aria-label="CiviGuard on GitHub">
-<path d="M457 345H854l12 12V594H469l-12 -12Z" fill="var(--panel)" stroke="var(--lime)" stroke-opacity=".38" stroke-width="1.2" class="link-border"/>
-<g class="motion">
-<rect x="467" y="321" width="389" height="29" rx="0" fill="url(#scan-gradient)"/>
-<animateTransform attributeName="transform" type="translate" from="0 0" to="0 246" dur="7.6s" begin="-1.6s" repeatCount="indefinite"/>
-<animate attributeName="opacity" values="0;.66;.66;0" keyTimes="0;.16;.84;1" dur="7.6s" begin="-1.6s" repeatCount="indefinite"/>
-</g>
-<text x="475" y="388" class="ink display" font-size="33" font-weight="790">CiviGuard</text>
-<text x="475" y="416" font-size="17.7" class="muted"><tspan x="475" dy="0">Citizens report incidents. Officers handle</tspan><tspan x="475" dy="22">cases with role-based access.</tspan></text>
-<path d="M578.7 512h31" fill="none" stroke="var(--line)" stroke-width="1.4"/>
-<circle class="motion" r="3.5" fill="var(--cyan)" opacity="0"><animateMotion path="M578.7 512h31" dur="3.8s" begin="0.0s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.14;0.53;1" calcMode="linear"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.14;0.165;0.505;0.53;1" dur="3.8s" begin="0.0s" repeatCount="indefinite"/></circle>
-<path d="M475.0 491H566.6666666666666l12 12V533H487.0l-12 -12Z" fill="var(--raised)" stroke="var(--cyan)" stroke-opacity=".38" stroke-width="1.2"/>
-<text x="526.8333333333334" y="518.0" class="cyan" font-size="16" font-weight="735" text-anchor="middle">Citizen</text>
-<g class="motion">
-<path d="M483.0 492H561.6666666666666" fill="none" stroke="var(--cyan)" stroke-width="2.5"/>
-<animate attributeName="opacity" values=".12;.93;.12" keyTimes="0;.53;1" dur="3.8s" begin="0.0s" repeatCount="indefinite"/>
-</g>
-<path d="M713.3 512h31" fill="none" stroke="var(--line)" stroke-width="1.4"/>
-<circle class="motion" r="3.5" fill="var(--pink)" opacity="0"><animateMotion path="M713.3 512h31" dur="3.8s" begin="-0.5s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.14;0.53;1" calcMode="linear"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.14;0.165;0.505;0.53;1" dur="3.8s" begin="-0.5s" repeatCount="indefinite"/></circle>
-<path d="M609.6666666666667 491H701.3333333333334l12 12V533H621.6666666666667l-12 -12Z" fill="var(--raised)" stroke="var(--pink)" stroke-opacity=".38" stroke-width="1.2"/>
-<text x="661.5000000000001" y="518.0" class="pink" font-size="16" font-weight="735" text-anchor="middle">Report</text>
-<g class="motion">
-<path d="M617.6666666666667 492H696.3333333333334" fill="none" stroke="var(--pink)" stroke-width="2.5"/>
-<animate attributeName="opacity" values=".12;.93;.12" keyTimes="0;.53;1" dur="3.8s" begin="-0.5s" repeatCount="indefinite"/>
-</g>
-<path d="M744.3333333333334 491H836.0l12 12V533H756.3333333333334l-12 -12Z" fill="var(--raised)" stroke="var(--lime)" stroke-opacity=".38" stroke-width="1.2"/>
-<text x="796.1666666666667" y="518.0" class="lime" font-size="16" font-weight="735" text-anchor="middle">Officer</text>
-<g class="motion">
-<path d="M752.3333333333334 492H831.0" fill="none" stroke="var(--lime)" stroke-width="2.5"/>
-<animate attributeName="opacity" values=".12;.93;.12" keyTimes="0;.53;1" dur="3.8s" begin="-1.0s" repeatCount="indefinite"/>
-</g>
-</a>
-</g>
+  <rect width="1120" height="92" fill="var(--bg)"/>
+  <path d="M24 66V47l22-22h519m231 0h278l22 22v19" fill="none" stroke="var(--grid)"/>
+  <path d="M24 47l22-22h80" fill="none" stroke="var(--pink)" stroke-width="2.3"/>
+  <text class="heading" x="54" y="69" fill="var(--ink)" style="font-size:40px">FEATURED PROJECTS</text>
+  <text class="micro" x="1065" y="60" text-anchor="end" fill="var(--lime)">PINNED ON GITHUB</text>
+  <rect class="scan" width="1120" height="92" fill="url(#scanlines)" opacity=".1" pointer-events="none"/>
 </svg>

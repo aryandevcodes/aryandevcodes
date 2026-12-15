@@ -1,48 +1,23 @@
-<picture>
-  <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./mobile/still/hero.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./still/hero.svg">
-  <source media="(max-width: 900px)" srcset="./mobile/hero.svg">
-  <img src="./hero.svg" width="900" alt="Orion Terminal. Aryan Raj, @aryandevcodes. Java backend developer in India.">
-</picture>
+<img src="./hero.svg" alt="Aryan Raj. Java backend developer in India.">
 
-<picture>
-  <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./mobile/still/about.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./still/about.svg">
-  <source media="(max-width: 900px)" srcset="./mobile/about.svg">
-  <img src="./about.svg" width="900" alt="Operator dossier. I build Java backends with Spring Boot, PostgreSQL, and AWS. I’m exploring distributed systems, microservices, and AI engineering.">
-</picture>
+<img src="./about.svg" alt="About. I build Java backends with Spring Boot, PostgreSQL, and AWS; explore AI engineering, distributed systems, and microservices; have 30+ Spring Boot builds, was an IIT Gandhinagar × Odoo 2025 hackathon finalist, and am open to Java and AI roles. Live GitHub metrics refresh automatically.">
 
-<picture>
-  <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./mobile/still/stack.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./still/stack.svg">
-  <source media="(max-width: 900px)" srcset="./mobile/stack.svg">
-  <img src="./stack.svg" width="900" alt="Tech loadout. Languages. Java, TypeScript, Python, SQL. Spring backend. Spring Boot, Spring Security, Spring Data JPA, Hibernate, OpenAPI. Data and messaging. PostgreSQL, Redis, Apache Kafka, Ably. Web client. React, Vite, Tailwind CSS. Cloud and delivery. AWS, Docker, Git, GitHub Actions, Linux. AI tools. Spring AI, Groq.">
-</picture>
+<img src="./journey.svg" alt="Engineering timeline: B.Tech in Artificial Intelligence and Machine Learning at Jai Narain College of Technology, Bhopal (2022–2026; first division with honours, CGPA 7.71); Java Development Intern at Coding Raja Technologies (May–June 2024); IIT Gandhinagar × Odoo Hackathon 2025 finalist; now a Java Backend Engineer in Bangalore focused on transactions, concurrency, security, and idempotency.">
 
-<picture>
-  <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./mobile/still/projects.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./still/projects.svg">
-  <source media="(max-width: 900px)" srcset="./mobile/projects.svg">
-  <img src="./projects.svg" width="900" alt="Mission board. Double Ledger uses idempotent UPI payments with paired debit and credit entries and ordered account locking. Syncora provides real-time chat, video calls, and a shared whiteboard. CiviGuard supports citizen incident reporting and role-based case management.">
-</picture>
+<img src="./stack.svg" alt="Tech arsenal. Java, Spring Boot, Spring Security, Spring Data JPA, PostgreSQL, Redis, Apache Kafka, AWS, Docker, React, TypeScript, testing with JUnit and Mockito, and CI/CD with GitHub Actions.">
 
-<picture>
-  <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./mobile/still/activity.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./still/activity.svg">
-  <source media="(max-width: 900px)" srcset="./mobile/activity.svg">
-  <img src="./activity.svg" width="900" alt="Contribution radar and daily calendar from 7 Dec 2025 to 9 Dec 2026. 283 contributions across 63 active days.">
-</picture>
+<img src="./ai.svg" alt="AI stack. Exploring AI engineering with Spring AI and RAG on a Java backend: documents, chunking, embeddings, pgvector, retrieval, and an LLM answer.">
 
-<picture>
-  <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./mobile/still/connect.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./still/connect.svg">
-  <source media="(max-width: 900px)" srcset="./mobile/connect.svg">
-  <img src="./connect.svg" width="900" alt="Comms network. GitHub at github.com/aryandevcodes, LinkedIn at linkedin.com/in/aryandevcodes, portfolio at aryandevcodes.me, and X at x.com/aryandevcodes.">
-</picture>
+<img src="./projects.svg" alt="Featured projects: Double Ledger, Syncora, CiviGuard and WorkZen.">
 
-<picture>
-  <source media="(max-width: 900px) and (prefers-reduced-motion: reduce)" srcset="./mobile/still/closing.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./still/closing.svg">
-  <source media="(max-width: 900px)" srcset="./mobile/closing.svg">
-  <img src="./closing.svg" width="900" alt="Orion Terminal. Keep the channel open. See you on the wire.">
-</picture>
+<a href="https://github.com/aryandevcodes/double-ledger-banking-system"><img src="./project-double-ledger.svg" alt="Double Ledger: idempotent UPI payments backed by a double-entry ledger and ordered locks. Java, Spring Boot, PostgreSQL, React."></a>
+
+<a href="https://github.com/aryandevcodes/syncora"><img src="./project-syncora.svg" width="49.9%" alt="Syncora: real-time team chat, video calls, and a shared whiteboard. Ably, ZegoCloud, React."></a><a href="https://github.com/aryandevcodes/civiguard"><img src="./project-civiguard.svg" width="49.9%" alt="CiviGuard: citizen crime reporting with role-based access on AWS. Spring Boot, PostgreSQL, AWS."></a>
+
+<a href="https://github.com/aryandevcodes/workzen-hr-management-system"><img src="./workzen.svg" alt="WorkZen HR operations spotlight: employee, attendance, leave, and payroll modules. Spring Boot, React, PostgreSQL, JWT, and role-based access. IIT Gandhinagar × Odoo Hackathon 2025 finalist."></a>
+
+<img src="./activity.svg" alt="Live GitHub contribution calendar and activity totals, refreshed automatically from GitHub.">
+
+<img src="./connect.svg" alt="Connect. GitHub at github.com/aryandevcodes, LinkedIn at linkedin.com/in/aryandevcodes, portfolio at aryandevcodes.me, and X at x.com/aryandevcodes.">
+
+<img src="./closing.svg" alt="Orion terminal. Keep the channel open // see you on the wire.">
