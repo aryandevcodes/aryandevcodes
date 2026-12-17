@@ -1,41 +1,42 @@
-# Installation
+# Installation and maintenance
 
-Target repository: `AryanDevCodes/AryanDevCodes`.
+This repository is the GitHub profile README for `aryandevcodes`.
 
-## 1. Copy the files
-Unzip so that `pixel-studio/` sits next to your clone, then:
+## Local setup
 
 ```bash
-git clone https://github.com/AryanDevCodes/AryanDevCodes.git
-cd AryanDevCodes
-git checkout -b pixel-studio
-cp README.md README.backup.md          # keep your old profile
-cp -R ../pixel-studio/. .              # includes the hidden .github folder
-git add .
-git commit -m "feat: Pixel Studio profile"
-git push -u origin pixel-studio
+git clone https://github.com/aryandevcodes/aryandevcodes.git
+cd aryandevcodes
+python -m pip install -r requirements.txt
 ```
 
-Open the branch on github.com and check the README there. Merge into `main` when happy.
+## Regenerate the artwork
 
-## 2. Turn on the stats dashboard
-1. **Settings > Actions > General > Workflow permissions**: choose *Read and write permissions*.
-2. After merging to `main`: **Actions > Pixel stats > Run workflow**.
-3. It then refreshes daily. Until the first run the card says "awaiting first sync".
+Edit `tools/pixel.py` for the shared palette and `tools/build.py` for layout, animation and project scenes.
 
-If a run fails, the previous card stays in place. Branch protection on `main` would block the bot's push.
-GitHub may pause scheduled workflows in a repository with no recent activity; re-enable it from the Actions tab.
-
-## 3. Add your portrait
 ```bash
-pip install Pillow
-python3 tools/apply_portrait.py path/to/portrait.png
-git add assets && git commit -m "feat: add pixel portrait" && git push
+python3 tools/build.py
+python3 tools/validate.py
+python3 -m unittest discover -s tests -v
 ```
-Use art already transformed to pixel style (8:9 ratio). A raw photo is only downsampled to 24 colours.
-To go back to the placeholder, delete `assets/character/portrait.png` and run `python3 tools/build.py`.
 
-## 4. Check on GitHub
-- Light and dark theme, desktop and phone.
-- Animations play (if you disabled autoplay for animated images in GitHub accessibility settings, they stay paused).
-- With "reduce motion" on in your OS, the static SVG/PNG versions should load. This is untested on GitHub itself.
+The build script regenerates the artwork under `assets/`. Review the generated images and the README before committing them.
+
+## Live GitHub data
+
+The `Refresh live GitHub profile data` workflow updates GitHub-backed labels and contribution data. It uses the repository-provided `GITHUB_TOKEN`; no personal access token should be committed to the repository.
+
+1. Open **Settings → Actions → General → Workflow permissions**.
+2. Allow read/write permissions if the workflow is expected to commit refreshed SVGs.
+3. Run the workflow manually once from the Actions tab, then inspect the generated diff.
+4. Scheduled refreshes run daily while GitHub Actions schedules are active.
+
+If a refresh fails, inspect the workflow log before changing generated artwork by hand.
+
+## Rendering and accessibility
+
+- Check the README on GitHub in both light and dark themes and at mobile width.
+- Animated GIFs are the primary presentation. Users who prefer less motion can pause animated images in GitHub accessibility settings or open the linked static hero image.
+- Keep descriptive alt text and equivalent text summaries for project names, technologies and achievements.
+- SVG source assets are intentionally static; motion belongs in GIF exports.
+- Do not use unverified employment titles, locations, metrics or project claims in the profile.
