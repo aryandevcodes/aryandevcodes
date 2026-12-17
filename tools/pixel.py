@@ -1,7 +1,7 @@
 """Shared palette, 5x7 bitmap font and SVG writer. Standard library only."""
-BG, BG2, SURF = "#080812", "#111126", "#191932"
-PUR, CYA, GRN, PNK = "#A78BFA", "#22D3EE", "#4ADE80", "#F472B6"
-TXT, MUT, BRD = "#F1F5F9", "#94A3B8", "#343052"
+BG, BG2, SURF = "#050611", "#0A1024", "#111A35"
+PUR, CYA, GRN, PNK = "#B026FF", "#00F5FF", "#39FF88", "#FF3CAC"
+TXT, MUT, BRD = "#EAFBFF", "#7C91B4", "#263B68"
 
 _G = """
 A .###.|#...#|#...#|#####|#...#|#...#|#...#
