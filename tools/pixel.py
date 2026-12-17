@@ -1,4 +1,5 @@
 """Shared palette, 5x7 bitmap font and SVG writer. Standard library only."""
+from html import escape
 BG, BG2, SURF = "#080812", "#111126", "#191932"
 PUR, CYA, GRN, PNK = "#A78BFA", "#22D3EE", "#4ADE80", "#F472B6"
 TXT, MUT, BRD = "#F1F5F9", "#94A3B8", "#343052"
@@ -90,8 +91,9 @@ class Svg:
         body = "".join(
             f'<path fill="{c}" d="' + "".join(f"M{x} {y}h{w}v{h}h-{w}z" for x, y, w, h in rs) + '"/>'
             for c, rs in self.paths if rs)
-        esc = self.title.replace("&", "&amp;").replace("<", "&lt;")
-        open(path, "w").write(
+        esc = escape(str(self.title), quote=False)
+        from pathlib import Path
+        Path(path).write_text(
             f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w*zoom}" height="{self.h*zoom}" '
             f'viewBox="0 0 {self.w} {self.h}" shape-rendering="crispEdges" role="img">'
             f'<title>{esc}</title>{body}</svg>\n')
