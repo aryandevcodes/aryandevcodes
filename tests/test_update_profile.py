@@ -96,7 +96,7 @@ class ProfileUpdateTests(unittest.TestCase):
                 "login": "aryandevcodes",
                 "name": "Aryan & Raj",
                 "followers": {"totalCount": 9},
-                "repositories": {"nodes": repos},
+                "repositories": {"totalCount": len(repos), "nodes": repos},
                 "contributionsCollection": {
                     "contributionCalendar": {
                         "totalContributions": 8,
