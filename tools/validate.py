@@ -1,23 +1,32 @@
 #!/usr/bin/env python3
-"""Checks SVG XML, GIF and PNG validity, README references and sizes."""
+"""Validate SVG XML, embedded animation elements and README image-only policy."""
 import re, sys, xml.etree.ElementTree as ET
 from pathlib import Path
-from PIL import Image
+
 root = Path(__file__).resolve().parent.parent
-bad = []
-for p in root.rglob("*.svg"):
-    try: ET.parse(p)
-    except ET.ParseError as e: bad.append(f"{p}: {e}")
-    if re.search(r"<(script|style|foreignObject|animate|filter)", p.read_text()): bad.append(f"{p}: unsupported element")
-for p in root.rglob("*.gif"):
-    g = Image.open(p)
-    for i in range(g.n_frames): g.seek(i); g.load()
-    print(f"gif {p.relative_to(root)}: {g.size} {g.n_frames} frames, loop={g.info.get('loop')}, {p.stat().st_size//1024} KB")
-for p in root.rglob("*.png"): Image.open(p).verify()
-refs = re.findall(r'(?:src|srcset)="(\./[^"]+)"', (root / "README.md").read_text())
-bad += [f"missing: {r}" for r in refs if not (root / r).is_file()]
-size = sum((root / r).stat().st_size for r in set(refs) if r.endswith(".gif"))
-print(f"{len(refs)} references; animated payload {size//1024} KB; "
-      f"all assets {sum(p.stat().st_size for p in (root/'assets').rglob('*') if p.is_file())//1024} KB")
-print("\n".join(bad) or "OK: no problems found")
-sys.exit(bool(bad))
+errors = []
+svg_files = list(root.rglob("*.svg"))
+for path in svg_files:
+    try:
+        tree = ET.parse(path)
+    except ET.ParseError as exc:
+        errors.append(f"{path.relative_to(root)}: invalid SVG XML: {exc}")
+        continue
+    for node in tree.iter():
+        tag = node.tag.rsplit("}", 1)[-1]
+        if tag in {"script", "foreignObject", "iframe", "object", "embed"}:
+            errors.append(f"{path.relative_to(root)}: disallowed element <{tag}>")
+readme = (root / "README.md").read_text(encoding="utf-8").strip()
+if not re.fullmatch(r'<div align="center"><img src="./profile\.svg" width="100%" alt="[^"]+" /></div>', readme):
+    errors.append("README.md must contain only the centered profile.svg image")
+profile = root / "profile.svg"
+if profile.exists():
+    svg = ET.parse(profile).getroot()
+    if svg.attrib.get("viewBox") != "0 0 1200 1740":
+        errors.append("profile.svg: unexpected viewBox")
+    animations = sum(1 for n in svg.iter() if n.tag.rsplit("}", 1)[-1] in {"animate", "animateTransform", "animateMotion"})
+    if animations < 12:
+        errors.append(f"profile.svg: expected rich motion, found {animations} animation nodes")
+print(f"Checked {len(svg_files)} SVG files.")
+print("\n".join(errors) if errors else "OK: README is SVG-only; profile SVG is valid and animated.")
+sys.exit(bool(errors))
