@@ -1,3 +1,4 @@
+
 name: Refresh live GitHub profile data
 
 on:
@@ -14,21 +15,43 @@ on:
 permissions:
   contents: write
 
+# Prevent overlapping runs from racing to push to the same branch.
+concurrency:
+  group: profile-data-refresh
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: profile-redesign
+          fetch-depth: 0
+
+      - name: Sync branch
+        run: |
+          git fetch origin profile-redesign
+          git reset --hard origin/profile-redesign
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
       - name: Fetch GitHub data and update SVGs
         run: python tools/update_profile.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit refreshed artwork
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add about.svg activity.svg closing.svg connect.svg hero.svg projects.svg project-double-ledger.svg project-syncora.svg project-civiguard.svg stack.svg workzen.svg
-          git diff --cached --quiet || (git commit -m "chore: refresh GitHub profile data" && git push)
+
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh GitHub profile data"
+            git push origin profile-redesign
+          fi
