@@ -95,7 +95,6 @@ I care about more than making an endpoint work. I want to understand what happen
 
 <div align="center">
   <img src="./activity.svg" width="100%" alt="GitHub contribution calendar and activity summary, refreshed automatically." />
-  <img src="./assets/stats/dashboard.svg" width="100%" alt="GitHub repository, language and contribution statistics dashboard." />
 </div>
 
 ## <img src="./assets/readme/repository.svg" height="28" alt="Milestones" />
