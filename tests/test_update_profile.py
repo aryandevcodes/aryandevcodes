@@ -56,7 +56,9 @@ class ProfileUpdateTests(unittest.TestCase):
         self.assertEqual(len(cells), 2)
         self.assertEqual(weekly, [2, 6])
         self.assertIn(">JAN</text>", months[0])
-        self.assertIn("weekly-high", update_profile.radar_markup(weekly))
+        markup = update_profile.radar_markup(weekly)
+        self.assertIn("weekly-high", markup)
+        self.assertNotIn("<animate", markup)
 
     def test_calendar_keeps_all_54_possible_week_columns_inside_the_panel(self):
         from datetime import timedelta
@@ -75,6 +77,17 @@ class ProfileUpdateTests(unittest.TestCase):
         self.assertEqual(len(weekly), 54)
         self.assertEqual(len(cells), 54)
         self.assertIn('x="520.00"', cells[-1])
+
+
+    def test_update_refuses_partial_repository_connection(self):
+        with self.assertRaisesRegex(ValueError, "refusing to publish incomplete"):
+            update_profile.update_assets(
+                {"public_repos": 101},
+                {"repositories": {"totalCount": 101, "nodes": []}},
+                b"",
+                "image/png",
+                date(2026, 1, 18),
+            )
 
     def test_update_refreshes_svg_text_calendar_and_avatar_without_invalid_xml(self):
         names = (
@@ -96,7 +109,7 @@ class ProfileUpdateTests(unittest.TestCase):
                 "login": "aryandevcodes",
                 "name": "Aryan & Raj",
                 "followers": {"totalCount": 9},
-                "repositories": {"nodes": repos},
+                "repositories": {"totalCount": len(repos), "nodes": repos},
                 "contributionsCollection": {
                     "contributionCalendar": {
                         "totalContributions": 8,

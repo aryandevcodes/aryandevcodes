@@ -20,7 +20,7 @@ Open the branch on github.com and check the README there. Merge into `main` when
 
 ## 2. Turn on the stats dashboard
 1. **Settings > Actions > General > Workflow permissions**: choose *Read and write permissions*.
-2. After merging to `main`: **Actions > Pixel stats > Run workflow**.
+2. On the `pixel-studio` branch: **Actions > Pixel stats > Run workflow**. The workflow explicitly checks out and updates that branch.
 3. It then refreshes daily. Until the first run the card says "awaiting first sync".
 
 If a run fails, the previous card stays in place. Branch protection on `main` would block the bot's push.
@@ -28,7 +28,7 @@ GitHub may pause scheduled workflows in a repository with no recent activity; re
 
 ## 3. Add your portrait
 ```bash
-pip install Pillow
+python -m pip install -r requirements.txt
 python3 tools/apply_portrait.py path/to/portrait.png
 git add assets && git commit -m "feat: add pixel portrait" && git push
 ```
@@ -39,3 +39,13 @@ To go back to the placeholder, delete `assets/character/portrait.png` and run `p
 - Light and dark theme, desktop and phone.
 - Animations play (if you disabled autoplay for animated images in GitHub accessibility settings, they stay paused).
 - With "reduce motion" on in your OS, the static SVG/PNG versions should load. This is untested on GitHub itself.
+
+## 5. Run checks locally
+
+```bash
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python tools/validate.py
+```
+
+The validation workflow runs these checks for pushes and pull requests on the profile branches.
