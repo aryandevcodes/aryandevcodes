@@ -41,6 +41,8 @@ def placeholder():
 
 def render(u):
     cc, repos = u["contributionsCollection"], u["repositories"]
+    if repos["totalCount"] > len(repos["nodes"]):
+        sys.exit("GitHub returned only the first 100 repositories; refusing incomplete statistics.")
     cal = cc["contributionCalendar"]
     s = frame(252, f"{USER}: GitHub activity and repository statistics")
     s.text(14, 27, f"{cal['totalContributions']} CONTRIBUTIONS / LAST 12 MONTHS", GRN)
