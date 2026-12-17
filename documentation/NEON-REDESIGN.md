@@ -1,22 +1,22 @@
-# Neon profile redesign
+# SVG-only neon profile
 
-The profile uses a dark midnight canvas with electric cyan, ultraviolet, hot magenta and signal-green accents. Animated GIFs carry the visual motion; static SVG/PNG artwork remains available as a fallback and source format.
+The GitHub profile is presented as one self-contained animated SVG. The README itself contains only the image embed; the visual contains all profile information, project cards and clickable links.
 
-## Visual hierarchy
+## Visual direction
 
-1. Animated hero and contact actions.
-2. Plain-text role summary and engineering focus.
-3. Animated technology and project showcases.
-4. Live GitHub activity and verified milestones.
-5. Animated footer and direct profile links.
+- Midnight navy background with electric cyan, ultraviolet, hot magenta and signal-green accents.
+- Neon-framed panels, pixel-inspired geometry, orbit rings, scan beam, moving highlights and blinking status indicators.
+- One continuous vertical dashboard with hero, technical stack, featured projects, engineering principles and contact links.
+- Vector-only artwork: no GIF or PNG is used by the profile README.
 
-## Motion principles
+## Motion and compatibility
 
-- GIF loops target approximately three seconds with 36 frames at 83 ms each.
-- Motion should reinforce the pixel-art identity, not obscure project names or technical descriptions.
-- Keep the profile understandable when images fail to load: meaningful alt text and equivalent Markdown text are required.
-- Do not claim that GitHub README markdown can automatically honor operating-system reduced-motion preferences. Offer static artwork links instead.
+The SVG uses native SVG SMIL animation elements. GitHub's sanitization/rendering behavior can vary; if an animation is not played in a particular viewer, the same SVG still renders as a static vector composition. No scripts, external images or embedded HTML are required.
 
 ## Source of truth
 
-Edit `tools/pixel.py` for colors and `tools/build.py` for layouts and scenes. Run the build and validator locally before publishing. The artwork workflow regenerates assets when those source files change on the profile branch.
+- `profile.svg`: complete profile artwork and all visible copy.
+- `README.md`: only the centered `profile.svg` image.
+- `tools/validate.py`: verifies SVG XML, animation presence and the image-only README policy.
+
+When changing profile details, edit the text and links directly in `profile.svg`. Do not add prose or additional images to README.
