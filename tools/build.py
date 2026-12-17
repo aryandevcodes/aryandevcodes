@@ -7,7 +7,7 @@ from pixel import *
 
 ROOT = Path(__file__).resolve().parent.parent
 A = ROOT / "assets"
-N, MS, W = 24, 125, 440          # 24 frames x 125 ms = 3 s seamless loop; 440 px logical -> 880 px
+N, MS, W = 36, 83, 440          # 36 frames x 83 ms ~= 3 s seamless loop; 440 px logical -> 880 px
 
 KEEPOUT = []                     # areas where decorative dots must not touch type
 
