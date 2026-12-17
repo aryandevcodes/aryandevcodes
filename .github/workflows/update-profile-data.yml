@@ -61,5 +61,6 @@ jobs:
 
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh GitHub profile data"
+            git pull --rebase origin profile-redesign
             git push origin profile-redesign
           fi
