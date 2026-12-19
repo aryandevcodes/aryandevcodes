@@ -21,3 +21,5 @@
 <img src="./connect.svg" alt="Connect. GitHub at github.com/aryandevcodes, LinkedIn at linkedin.com/in/aryandevcodes, portfolio at aryandevcodes.me, and X at x.com/aryandevcodes.">
 
 <img src="./closing.svg" alt="Orion terminal. Keep the channel open // see you on the wire.">
+
+[![aryandevcodes' GitHub stats](https://gitshine.com/card/aryandevcodes)](https://gitshine.com/stats/aryandevcodes)
