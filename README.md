@@ -2,6 +2,8 @@
 
 <img src="./about.svg" alt="About. I build Java backends with Spring Boot, PostgreSQL, and AWS; explore AI engineering, distributed systems, and microservices; have 30+ Spring Boot builds, was an IIT Gandhinagar × Odoo 2025 hackathon finalist, and am open to Java and AI roles. Live GitHub metrics refresh automatically.">
 
+[![aryandevcodes' GitHub stats](https://gitshine.com/card/aryandevcodes)](https://gitshine.com/stats/aryandevcodes)
+
 <img src="./journey.svg" alt="Engineering timeline: B.Tech in Artificial Intelligence and Machine Learning at Jai Narain College of Technology, Bhopal (2022–2026; first division with honours, CGPA 7.71); Java Development Intern at Coding Raja Technologies (May–June 2024); IIT Gandhinagar × Odoo Hackathon 2025 finalist; now a Java Backend Engineer in Bangalore focused on transactions, concurrency, security, and idempotency.">
 
 <img src="./stack.svg" alt="Tech arsenal. Java, Spring Boot, Spring Security, Spring Data JPA, PostgreSQL, Redis, Apache Kafka, AWS, Docker, React, TypeScript, testing with JUnit and Mockito, and CI/CD with GitHub Actions.">
@@ -21,5 +23,3 @@
 <img src="./connect.svg" alt="Connect. GitHub at github.com/aryandevcodes, LinkedIn at linkedin.com/in/aryandevcodes, portfolio at aryandevcodes.me, and X at x.com/aryandevcodes.">
 
 <img src="./closing.svg" alt="Orion terminal. Keep the channel open // see you on the wire.">
-
-[![aryandevcodes' GitHub stats](https://gitshine.com/card/aryandevcodes)](https://gitshine.com/stats/aryandevcodes)
