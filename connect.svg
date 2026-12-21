@@ -96,7 +96,7 @@
   <path d="M24 67V47l22-22h303m463 0h262l22 22v20M24 310l14 14h1044l14-14" fill="none" stroke="var(--grid)"/>
   <path d="M24 47l22-22h73m977 285-14 14h-77" fill="none" stroke="var(--cyan)" stroke-width="2.3"/>
   <text class="heading" x="54" y="69" fill="var(--ink)" style="font-size:40px">CONNECT</text>
-  <text id="github-network-metrics" class="micro" x="1062" y="60" text-anchor="end" fill="var(--muted)">21 REPOS / 10 FOLLOWERS</text>
+  <text id="github-network-metrics" class="micro" x="1062" y="60" text-anchor="end" fill="var(--muted)">22 REPOS / 10 FOLLOWERS</text>
 
   <g fill="none" stroke-width="2.2">
     <use href="#north" stroke="var(--cyan)" opacity=".49"/>
