@@ -18,7 +18,7 @@ Do not hand-edit generated art. Change `tools/build.py`, then run `python3 tools
 - Canvas is 440 logical px, exported at 2x (880 px).
 - Loop: 24 frames at 125 ms (3 s). Change `N` and `MS` in `build.py`.
 - Hero and character-profile SVGs embed the full-resolution portrait in their framed avatar slots. Their GIF and static PNG variants use the portrait at the slot's native output resolution; GIF colors remain palette-limited for animation.
-- All motion is in GIFs; SVGs are deliberately static (no CSS, SMIL, filters or foreignObject).
+- All motion is in GIFs; SVGs are deliberately static (no CSS, SMIL, filters or foreignObject). `python tools/validate.py` enforces this policy.
 
 ## Common edits
 - Skills: `STACK` in `build.py`. Project text: `ledger()`, `syncora()`, `rag()`.
@@ -27,6 +27,8 @@ Do not hand-edit generated art. Change `tools/build.py`, then run `python3 tools
 - Text on phones is small inside images, which is why key facts are repeated as README text and alt text.
 
 ## Before you publish
+
+Run `python -m unittest discover -s tests -v` and `python tools/validate.py` before committing. The CI workflow runs both checks on profile-branch pushes and pull requests.
 - **Syncora:** the card says Apache Kafka, as in your brief. The public `syncora` repository showed no Kafka
   dependency when checked on 2026-12-04 (it uses WebSockets and Ably). Push the Kafka work or edit the card.
 - **Syncora and RAG Chatbot** have no repository links because none were supplied.

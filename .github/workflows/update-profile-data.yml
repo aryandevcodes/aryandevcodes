@@ -39,6 +39,14 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install validation dependency
+        run: python -m pip install --disable-pip-version-check "Pillow>=10,<13"
+
+      - name: Run tests and validate source assets
+        run: |
+          python -m unittest discover -s tests -v
+          python tools/validate.py
+
       - name: Fetch GitHub data and update SVGs
         run: python tools/update_profile.py
         env:
@@ -49,9 +57,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add about.svg activity.svg closing.svg connect.svg hero.svg projects.svg project-double-ledger.svg project-syncora.svg project-civiguard.svg stack.svg workzen.svg
+          git add about.svg activity.svg closing.svg connect.svg hero.svg project-double-ledger.svg project-syncora.svg project-civiguard.svg stack.svg workzen.svg
 
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh GitHub profile data"
+            git pull --rebase origin profile-redesign
             git push origin profile-redesign
           fi

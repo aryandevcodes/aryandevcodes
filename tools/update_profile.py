@@ -21,6 +21,7 @@ query($login:String!, $from:DateTime!, $to:DateTime!) {
     name login avatarUrl followers { totalCount }
     repositories(first:100, ownerAffiliations:OWNER, isFork:false,
       privacy:PUBLIC, orderBy:{field:PUSHED_AT,direction:DESC}) {
+      totalCount
       nodes {
         name stargazerCount pushedAt
         languages(first:10, orderBy:{field:SIZE,direction:DESC}) {
@@ -213,15 +214,9 @@ def radar_markup(weekly):
             output.append(
                 f'<path class="{class_name}" d="{" ".join(paths[class_name])}"/>'
             )
-    for offset, (index, x, y) in enumerate(points[-2:]):
-        begin = -2.2 * (1 - offset)
+    for _, x, y in points[-2:]:
         output.append(
             f'<circle cx="{x:.2f}" cy="{y:.2f}" r="2.8" fill="var(--lime)"/>'
-            f'<circle class="motion" cx="{x:.2f}" cy="{y:.2f}" r="3" '
-            'fill="none" stroke="var(--lime)" stroke-width="1.5" opacity="0">'
-            f'<animate attributeName="r" from="3" to="26" dur="4.4s" begin="{begin:.1f}s" repeatCount="indefinite"/>'
-            f'<animate attributeName="opacity" values="0;.9;0" keyTimes="0;.16;1" '
-            f'dur="4.4s" begin="{begin:.1f}s" repeatCount="indefinite"/></circle>'
         )
     return "\n      ".join(output)
 
@@ -239,7 +234,14 @@ def top_languages(repositories):
 
 
 def update_assets(profile, user, avatar, content_type, today):
-    repositories = user["repositories"]["nodes"]
+    repository_connection = user["repositories"]
+    repositories = repository_connection["nodes"]
+    if repository_connection["totalCount"] > len(repositories):
+        raise ValueError(
+            f"GitHub returned {len(repositories)} of "
+            f"{repository_connection['totalCount']} public repositories; "
+            "refusing to publish incomplete language and project metrics."
+        )
     repos_by_name = {repo["name"].lower(): repo for repo in repositories}
     required = (
         "double-ledger-banking-system",
@@ -332,12 +334,19 @@ def update_assets(profile, user, avatar, content_type, today):
         ElementTree.fromstring(updated)
         outputs[name] = updated
 
+    # Validate every output before touching the working tree, then replace
+    # each changed file atomically so an interrupted write cannot truncate SVGs.
     for name, updated in outputs.items():
         path = ROOT / name
-        original = path.read_text()
-        if updated != original:
-            path.write_text(updated)
-            print(f"Updated {name}")
+        if updated == path.read_text():
+            continue
+        temporary = path.with_name(path.name + ".tmp")
+        try:
+            temporary.write_text(updated)
+            os.replace(temporary, path)
+        finally:
+            temporary.unlink(missing_ok=True)
+        print(f"Updated {name}")
 
 
 def main():
