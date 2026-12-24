@@ -114,7 +114,7 @@
           <text class="tile-s" x="15" y="39" fill="var(--muted)">React web client</text>
         </g>
         <path d="M22 264h485" stroke="var(--grid)" opacity=".6"/>
-        <text id="project-syncora-meta" class="micro" x="26" y="283" fill="currentColor">★ 2 / PUSHED 2026-12-19</text>
+        <text id="project-syncora-meta" class="micro" x="26" y="283" fill="currentColor">★ 2 / PUSHED 2026-12-24</text>
         <text class="micro" x="26" y="299" fill="currentColor">ABLY / ZEGOCLOUD / REACT</text>
       </g>
     </a>
