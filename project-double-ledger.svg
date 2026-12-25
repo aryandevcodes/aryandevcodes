@@ -111,7 +111,7 @@
           <text class="tile-s" x="15" y="39" fill="var(--muted)">Consistent lock ordering</text>
         </g>
         <path d="M23 218h607" stroke="var(--grid)" opacity=".6"/>
-        <text id="project-double-ledger-meta" class="micro" x="26" y="241" fill="currentColor">★ 5 / PUSHED 2026-12-22</text>
+        <text id="project-double-ledger-meta" class="micro" x="26" y="241" fill="currentColor">★ 5 / PUSHED 2026-12-24</text>
         <text class="micro" x="26" y="260" fill="currentColor">JAVA / SPRING BOOT / POSTGRESQL / REACT</text>
         <g transform="translate(68 30)">
           <g fill="none" stroke-width="2">
